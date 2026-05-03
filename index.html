@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currículo | Mayko de Sá Martins</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root{
+    --primary:#2563eb;
+    --secondary:#1e293b;
+    --bg:#f1f5f9;
+    --card:#ffffff;
+    --text:#0f172a;
+    --muted:#64748b;
+    --radius:18px;
+    --shadow:0 12px 35px rgba(0,0,0,.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    background:linear-gradient(135deg,#e2e8f0,#f8fafc);
+    color:var(--text);
+}
+
+.container{
+    max-width:1200px;
+}
+
+.card{
+    border:none;
+    border-radius:var(--radius);
+    background:var(--card);
+    box-shadow:var(--shadow);
+    margin-bottom:24px;
+    transition:.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-bottom:35px;
+    padding:25px;
+    background:rgba(255,255,255,.85);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+}
+
+.profile-img{
+    width:95px;
+    height:95px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid var(--primary);
+}
+
+.header h1{
+    font-size:32px;
+    font-weight:800;
+    margin-bottom:5px;
+}
+
+.header span{
+    color:var(--muted);
+    font-size:15px;
+}
+
+.social a{
+    font-size:22px;
+    color:var(--primary);
+    margin-right:12px;
+    transition:.3s;
+}
+
+.social a:hover{
+    color:#1d4ed8;
+}
+
+h2{
+    font-size:22px;
+    margin-bottom:18px;
+    color:var(--primary);
+    font-weight:700;
+}
+
+p,li,a{
+    font-size:15px;
+    color:var(--muted);
+    text-decoration:none;
+    line-height:1.7;
+}
+
+ul{
+    padding-left:18px;
+}
+
+.skill{
+    margin-bottom:16px;
+}
+
+.skill span{
+    font-size:13px;
+    font-weight:600;
+    color:var(--muted);
+}
+
+.progress{
+    height:9px;
+    border-radius:50px;
+    background:#e2e8f0;
+}
+
+.progress-bar{
+    border-radius:50px;
+}
+
+.btn-custom{
+    border-radius:10px;
+    padding:8px 14px;
+    font-weight:600;
+}
+
+.project-card{
+    padding:15px;
+    border-left:4px solid var(--primary);
+    background:#f8fafc;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+.badge-tech{
+    background:rgba(37,99,235,.12);
+    color:var(--primary);
+    padding:6px 10px;
+    border-radius:30px;
+    margin:3px;
+    display:inline-block;
+    font-size:13px;
+}
+
+/* DARK MODE */
+.dark{
+    background:linear-gradient(135deg,#020617,#0f172a);
+    color:#f8fafc;
+}
+
+.dark .header,
+.dark .card{
+    background:#111827;
+    box-shadow:none;
+}
+
+.dark p,
+.dark li,
+.dark span,
+.dark a{
+    color:#cbd5e1;
+}
+
+.dark .project-card{
+    background:#1e293b;
+}
+
+.dark h2{
+    color:#60a5fa;
+}
+
+/* PRINT */
+@media print{
+    @page{
+        size:A4;
+        margin:1cm;
+    }
+
+    body{
+        background:#fff !important;
+        color:#000 !important;
+    }
+
+    .btn,
+    .progress{
+        display:none !important;
+    }
+
+    .card,
+    .header{
+        box-shadow:none !important;
+        border:1px solid #ddd;
+    }
+
+    h1,h2,p,li,a,span{
+        color:#000 !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container my-4">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="d-flex align-items-center gap-4 flex-wrap">
+            <img src="https://github.com/maykodesa.png" alt="Mayko" class="profile-img">
+
+            <div>
+                <h1>Mayko de Sá Martins</h1>
+                <span>Analista de TI | Automação | Suporte Técnico | Desenvolvimento Web</span>
+
+                <div class="social mt-2">
+                    <a href="https://github.com/maykodesa" target="_blank"><i class="bi bi-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://wa.me/5562981662158" target="_blank"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <button class="btn btn-outline-dark btn-sm btn-custom" onclick="toggleDark()">
+                <i class="bi bi-moon"></i>
+            </button>
+
+            <button class="btn btn-primary btn-sm btn-custom" onclick="window.print()">
+                <i class="bi bi-download"></i> PDF
+            </button>
+        </div>
+    </div>
+
+    <div class="row">
+
+        <!-- LATERAL -->
+        <div class="col-lg-4">
+
+            <!-- CONTATO -->
+            <div class="card p-4">
+                <h2>Contato</h2>
+                <p><i class="bi bi-envelope"></i> mayko212@gmail.com</p>
+                <p><i class="bi bi-phone"></i> (62) 98166-2158</p>
+                <p><i class="bi bi-github"></i> github.com/maykodesa</p>
+                <p><i class="bi bi-geo-alt"></i> Brasil</p>
+            </div>
+
+            <!-- HABILIDADES -->
+            <div class="card p-4">
+                <h2>Habilidades</h2>
+
+                <div class="skill">
+                    <div class="d-flex justify-content-between">
+                        <p class="mb-1">Pacote Office</p>
+                        <span>95%</span>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-success" style="width:95%"></div></div>
+                </div>
+
+                <div class="skill">
+                    <div class="d-flex justify-content-between">
+                        <p class="mb-1">Redes / Infraestrutura</p>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-info" style="width:85%"></div></div>
+                </div>
+
+                <div class="skill">
+                    <div class="d-flex justify-content-between">
+                        <p class="mb-1">Hardware / Manutenção</p>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-warning" style="width:90%"></div></div>
+                </div>
+
+                <div class="skill">
+                    <div class="d-flex justify-content-between">
+                        <p class="mb-1">SQL / Banco de Dados</p>
+                        <span>70%</span>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-primary" style="width:70%"></div></div>
+                </div>
+
+                <div class="skill">
+                    <div class="d-flex justify-content-between">
+                        <p class="mb-1">HTML / CSS / JS</p>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-secondary" style="width:75%"></div></div>
+                </div>
+            </div>
+
+            <!-- TECNOLOGIAS -->
+            <div class="card p-4">
+                <h2>Tecnologias</h2>
+                <span class="badge-tech">Linux</span>
+                <span class="badge-tech">Shell Script</span>
+                <span class="badge-tech">PHP</span>
+                <span class="badge-tech">MySQL</span>
+                <span class="badge-tech">Bootstrap</span>
+                <span class="badge-tech">JavaScript</span>
+            </div>
+
+        </div>
+
+        <!-- CONTEÚDO -->
+        <div class="col-lg-8">
+
+            <!-- RESUMO -->
+            <div class="card p-4">
+                <h2>Resumo Profissional</h2>
+                <p>
+                    Profissional com experiência em suporte técnico, infraestrutura, automação de processos,
+                    desenvolvimento de soluções internas e otimização operacional.
+                    Atuação com Linux, Shell Script, redes, manutenção, desenvolvimento web e melhoria contínua,
+                    sempre com foco em produtividade, eficiência e resolução de problemas.
+                </p>
+            </div>
+
+            <!-- EXPERIÊNCIA -->
+            <div class="card p-4">
+                <h2>Experiência Profissional</h2>
+                <ul>
+                    <li><strong>Assistente de Informática – Atacadão S.A.</strong> (2021 – Atual)</li>
+                    <li><strong>Estagiário – Ministério dos Transportes</strong> (2016 – 2017)</li>
+                </ul>
+            </div>
+
+            <!-- FORMAÇÃO -->
+            <div class="card p-4">
+                <h2>Formação Acadêmica</h2>
+                <p><strong>Sistemas de Informação</strong> – Universidade Projeção (2014 – 2017)</p>
+            </div>
+
+            <!-- PROJETOS -->
+            <div class="card p-4">
+                <h2>Projetos em Destaque</h2>
+
+                <div class="project-card">
+                    <strong>Automação de Relatórios em Shell Script</strong>
+                    <p>Desenvolvimento de scripts para processamento automatizado de arquivos, relatórios e tarefas operacionais.</p>
+                </div>
+
+                <div class="project-card">
+                    <strong>Etiquetas ZPL e Impressão Industrial</strong>
+                    <p>Manipulação e automação de etiquetas para processos internos com foco em produtividade.</p>
+                </div>
+
+                <div class="project-card">
+                    <strong>Sistemas Web e SaaS</strong>
+                    <p>Criação de dashboards, interfaces administrativas e soluções digitais para gestão.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+function toggleDark(){
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
